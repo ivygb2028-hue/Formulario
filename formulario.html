@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="X-UA- Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="Estilos_formulario.css">
+  <title> Formulario de Captura </title>
+</head>
+<body bgcolor="8cbff8">
+  <div>
+    <h1> <b> FORMULARIO DE CAPTURA </b></h1>
+    <form method="" action="">
+
+      <fieldset>
+        <legend>Datos Personales</legend>
+        <br>
+        <label> Nombre: <input type="text" id="name" name="Nombre" size="20" required> </label> <br>
+        <br> <label> Género: <input type="text" id="gen" name="Género" size="10" required> </label> <br>
+        <br> <label> Edad: <input type="text" id="ed" name="Edad" size="5" required> </label>
+      </fieldset>
+
+      <legend>  <br> </legend>
+      <fieldset>  
+        <legend> Preguntas... </legend>
+        <p> ¿Cuál es tu sistema operativo favorito? </p>
+        <label> <input type="radio" name="os" value="windows" required> Windows </label>
+        <label> <input type="radio" name="os" value="macos" required> MacOS </label>
+        <label> <input type="radio" name="os" value="linux" required> Linux </label>
+        <legend>  <br> </legend>
+        <p> ¿Qué tecnologías utilizas? (Selecciona todas las que correspondan) </p>
+        <label> <input type="checkbox" name="tech" value="html"> HTML </label>
+        <label> <input type="checkbox" name="tech" value="css"> CSS </label>
+        <label> <input type="checkbox" name="tech" value="javascript"> JavaScript </label>
+      </fieldset>
+
+      <legend>  <br> </legend>
+      <fieldset>  
+        <legend> -Comentarios Finales- </legend> <br>
+        <label for="comments"> Escribe tus comentarios: </label>
+        <br> <textarea id="comments" name="comments" rows="5"> </textarea>
+      </fieldset>
+      <br> <input type="submit">
+    </form>
+</body>
+</html>
